@@ -31,7 +31,7 @@
     "moment": "2.29.4",
     "tinycolor2": "1.4.2",
     "transform-parser": "1.0.1",
-    "uuid": "8.3.2"
+    "uuid": "14.0.0"
   },
   "devDependencies": {
     "@jsreport/office": "4.2.0",

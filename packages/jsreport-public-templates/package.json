@@ -27,7 +27,7 @@
     "test": "mocha test --timeout=5000 && standard"
   },
   "dependencies": {
-    "uuid": "8.3.2"
+    "uuid": "14.0.0"
   },
   "devDependencies": {
     "@jsreport/jsreport-authentication": "4.3.0",
